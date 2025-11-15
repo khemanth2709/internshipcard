@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stunning Internships</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            perspective: 1000px;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(135deg, #4c51bf, #6b46c1);
+            transition: all 0.3s ease;
+        }
+
+        .btn-gradient:hover {
+            background: linear-gradient(135deg, #6b46c1, #4c51bf);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(107, 70, 193, 0.5), 0 4px 6px -2px rgba(107, 70, 193, 0.2);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card-bg {
+            background: rgba(31, 41, 55, 0.7);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(75, 85, 99, 0.5);
+            transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            transform-style: preserve-3d;
+            animation: fadeIn 0.8s ease-out both;
+        }
+
+        .card-bg:hover {
+            transform: scale(1.03) rotateY(3deg);
+            border-color: #a78bfa;
+            box-shadow: 0 30px 40px -10px rgba(0, 0, 0, 0.6), 0 10px 15px -5px rgba(107, 70, 193, 0.6);
+        }
+
+        .card-content {
+            transform: translateZ(20px);
+        }
+
+        .hidden-by-filter {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-gray-200 min-h-screen p-4 sm:p-8">
+    <div class="max-w-7xl mx-auto">
+        <h1 class="text-5xl sm:text-7xl font-extrabold mb-2 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-indigo-500 tracking-tight">
+            Elevate Your Career
+        </h1>
+        <p class="text-xl sm:text-2xl text-gray-400 mb-8">
+            Explore 4 cutting-edge virtual internship programs.
+        </p>
+
+        <div class="mb-10 p-4 bg-gray-800 rounded-xl shadow-2xl flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 items-center">
+            <input type="text" id="searchInput" placeholder="Search by tech stack (e.g., Python, Java)" class="w-full sm:w-2/3 p-3 rounded-lg bg-gray-700 border border-gray-600 focus:ring-purple-500 focus:border-purple-500 text-white placeholder-gray-400 transition duration-300">
+            <button id="filterButton" class="w-full sm:w-1/3 p-3 btn-gradient rounded-lg font-bold text-white shadow-xl hover:shadow-purple-700/50">
+                Apply Filters
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" id="internshipGrid">
+            <div class="card-bg p-6 rounded-2xl shadow-xl internship-card" style="animation-delay: 0.1s;" data-tech="web development html css javascript frontend backend fullstack">
+                <div class="card-content">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-4xl transform translateZ(10px)">💻</span>
+                        <h2 class="text-xl font-bold text-white transform translateZ(10px)">Web Development Program</h2>
+                    </div>
+                    <ul class="space-y-3 text-gray-300 mb-6 border-l-2 border-indigo-500 pl-4">
+                        <li class="flex items-center">
+                            <span class="mr-2 text-indigo-400">🕒</span>
+                            Duration: <span class="font-semibold ml-1">1 month / 2 months</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-indigo-400">🌍</span>
+                            Location: <span class="font-semibold ml-1">Virtual</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-indigo-400">💰</span>
+                            Stipend: <span class="font-semibold ml-1">Unpaid / Performance-Based</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-indigo-400">📅</span>
+                            Start date: <span class="font-semibold ml-1">05 Nov 2023</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.vaultofcodes.in/" target="_blank" class="btn-gradient w-full py-3 block text-center rounded-lg font-bold text-white shadow-lg transform translateZ(5px)">
+                        View Details
+                    </a>
+                </div>
+            </div>
+
+            <div class="card-bg p-6 rounded-2xl shadow-xl internship-card" style="animation-delay: 0.2s;" data-tech="app development mobile ios android native cross-platform swift kotlin react native flutter">
+                <div class="card-content">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-4xl transform translateZ(10px)">📱</span>
+                        <h2 class="text-xl font-bold text-white transform translateZ(10px)">App Development Program</h2>
+                    </div>
+                    <ul class="space-y-3 text-gray-300 mb-6 border-l-2 border-purple-500 pl-4">
+                        <li class="flex items-center">
+                            <span class="mr-2 text-purple-400">🕒</span>
+                            Duration: <span class="font-semibold ml-1">1 month / 2 months</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-purple-400">🌍</span>
+                            Location: <span class="font-semibold ml-1">Virtual</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-purple-400">💰</span>
+                            Stipend: <span class="font-semibold ml-1">Unpaid / Performance-Based</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-purple-400">📅</span>
+                            Start date: <span class="font-semibold ml-1">05 Nov 2023</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.vaultofcodes.in/" target="_blank" class="btn-gradient w-full py-3 block text-center rounded-lg font-bold text-white shadow-lg transform translateZ(5px)">
+                        View Details
+                    </a>
+                </div>
+            </div>
+
+            <div class="card-bg p-6 rounded-2xl shadow-xl internship-card" style="animation-delay: 0.3s;" data-tech="python scripting data science machine learning django flask jupyter numpy pandas">
+                <div class="card-content">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-4xl transform translateZ(10px)">🐍</span>
+                        <h2 class="text-xl font-bold text-white transform translateZ(10px)">Python Programming Program</h2>
+                    </div>
+                    <ul class="space-y-3 text-gray-300 mb-6 border-l-2 border-pink-500 pl-4">
+                        <li class="flex items-center">
+                            <span class="mr-2 text-pink-400">🕒</span>
+                            Duration: <span class="font-semibold ml-1">1 month / 2 months</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-pink-400">🌍</span>
+                            Location: <span class="font-semibold ml-1">Virtual</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-pink-400">💰</span>
+                            Stipend: <span class="font-semibold ml-1">Unpaid / Performance-Based</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-pink-400">📅</span>
+                            Start date: <span class="font-semibold ml-1">05 Nov 2023</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.vaultofcodes.in/" target="_blank" class="btn-gradient w-full py-3 block text-center rounded-lg font-bold text-white shadow-lg transform translateZ(5px)">
+                        View Details
+                    </a>
+                </div>
+            </div>
+
+            <div class="card-bg p-6 rounded-2xl shadow-xl internship-card" style="animation-delay: 0.4s;" data-tech="java programming spring boot enterprise jvm android microservices maven gradle">
+                <div class="card-content">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-4xl transform translateZ(10px)">☕</span>
+                        <h2 class="text-xl font-bold text-white transform translateZ(10px)">Java Programming Program</h2>
+                    </div>
+                    <ul class="space-y-3 text-gray-300 mb-6 border-l-2 border-yellow-500 pl-4">
+                        <li class="flex items-center">
+                            <span class="mr-2 text-yellow-400">🕒</span>
+                            Duration: <span class="font-semibold ml-1">1 month / 2 months</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-yellow-400">🌍</span>
+                            Location: <span class="font-semibold ml-1">Virtual</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-yellow-400">💰</span>
+                            Stipend: <span class="font-semibold ml-1">Unpaid / Performance-Based</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-2 text-yellow-400">📅</span>
+                            Start date: <span class="font-semibold ml-1">05 Nov 2023</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.vaultofcodes.in/" target="_blank" class="btn-gradient w-full py-3 block text-center rounded-lg font-bold text-white shadow-lg transform translateZ(5px)">
+                        View Details
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.getElementById('searchInput');
+            const filterButton = document.getElementById('filterButton');
+            const cards = document.querySelectorAll('.internship-card');
+
+            const filterCards = () => {
+                const query = searchInput.value.toLowerCase().trim();
+
+                cards.forEach(card => {
+                    const techStack = card.getAttribute('data-tech').toLowerCase();
+                    const isMatch = techStack.includes(query);
+
+                    if (isMatch) {
+                        card.classList.remove('hidden-by-filter');
+                    } else {
+                        card.classList.add('hidden-by-filter');
+                    }
+                });
+            };
+
+            filterButton.addEventListener('click', filterCards);
+            searchInput.addEventListener('keyup', filterCards);
+        });
+    </script>
+</body>
+
+</html>
